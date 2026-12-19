@@ -1,5 +1,6 @@
 # a whole ton of imported modules
 from __future__ import annotations
+import random
 
 from flask import Flask, request, abort, redirect
 from blueprints.posts import posts
@@ -10,6 +11,7 @@ from blueprints.admin import admin
 from blueprints.errors import errors
 from helpers.db import *
 from helpers.auth import *
+from models import sand_transfer_protocol
 from models.auth_token import Token
 import os
 from dotenv import load_dotenv
@@ -76,7 +78,7 @@ dictConfig({
 # I FREAKIN HATE THE JORDAN SCHOOL DISTRICT AAAAAAAAAAAAAAAAAAAAAAAA
 # My entire future is at the mercy of this STUPID system
 # They are threatening to blacklist me from school systems and make school a nightmare for me
-# Let it be known that my rights have been violated over IDIOTNET
+# Let it be known that my rights have been violated over chudnet
 SCHOOL_NETWORKS = [
     ipaddress.ip_network('204.113.0.0/16'),   # UEN
     ipaddress.ip_network('163.248.128.0/17'), # Jordan School District
@@ -93,9 +95,15 @@ load_dotenv()
 limiter.init_app(app)
 
 # not thanks to my good friend Tristin Porter for the rate limit system (it slowed down the website)
-# https://github.com/nonsense-digital/IdiotNet/issues/1
+# https://github.com/nonsense-digital/chudnet/issues/1
 @app.before_request
 def before_request():
+    if request.endpoint == 'static' or request.endpoint == 'post.images':
+        g.fart=sand_transfer_protocol.generate_dooblitron_particles(15) # dont judge me
+    else:
+        g.fart=sand_transfer_protocol.generate_dooblitron_particles(6)
+        
+
     # only track the client if it is requesting a non-static endpoint
     if request.endpoint != 'static' and request.endpoint != 'post.images':
         # get user, db, client info

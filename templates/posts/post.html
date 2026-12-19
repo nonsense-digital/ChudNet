@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 
-{% block title %}IdiotNet | {{ post.title if post.approved else 'Private Post' }}{% endblock %}
+{% block title %}chudnet | {{ post.title if post.approved else 'Private Post' }}{% endblock %}
 {% block content %}
     {% if ((not post.approved) and (post.author.user_id == user.user_id)) or post.approved or (user and user.role.value != 'member') %}
         {% if not post.approved %}

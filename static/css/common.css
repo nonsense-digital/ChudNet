@@ -67,8 +67,12 @@ input:hover, textarea:hover, input:focus, textarea:focus {
 }
 
 button, input:not(#query, #title, #content) {
-    background-color: #eeebe3;
+    background-color: #a3f4ff;
     box-shadow: 2px 1px 5px black;
+}
+
+#content{
+    width: 10px;
 }
 
 button:hover, input:not(.searchbox, #title, #content):hover, button:focus, input:not(.searchbox, #title, #content):focus {
@@ -91,7 +95,7 @@ input[type="checkbox"]:disabled{
 }
 
 a:not(.nav-button) {
-    color: #000000;
+   color: purple;
     text-decoration: underline;
 }
 
@@ -109,8 +113,8 @@ a:not(.nav-button, .mod-menu ul li a):hover, a:not(.nav-button, .mod-menu ul li 
     height: 6vh;
     min-height: 57px;
     margin: 0 -2px 4px -2px;
-    background-color: #dcddd6;
-    border: 2px solid #dcddd6;
+    background-color: #a3f4ff;
+    border: 2px solid #a3f4ff;
     border-bottom-color: #000000;
 }
 
@@ -122,8 +126,8 @@ a:not(.nav-button, .mod-menu ul li a):hover, a:not(.nav-button, .mod-menu ul li 
 #burger {
     display: none;
     margin: 0 -2px 4px -2px;
-    background-color: #dcddd6;
-    border: 2px solid #dcddd6;
+    background-color: #a3f4ff;
+    border: 2px solid #a3f4ff;
     border-bottom-color: #000000;
 }
 
@@ -153,7 +157,7 @@ a:not(.nav-button, .mod-menu ul li a):hover, a:not(.nav-button, .mod-menu ul li 
         height: auto;
         border: 2px solid #000000;
         border-radius: 5px;
-        background-color: yellow;
+        background-color: #ff5000;
     }
     .mobar img:hover, .mobar img:focus{background-color: #364065}
 
@@ -179,12 +183,12 @@ a:not(.nav-button, .mod-menu ul li a):hover, a:not(.nav-button, .mod-menu ul li 
 /* this ensures flex only applies when the screen is wide enough */
 @media only screen and (min-width: 1258px){nav{display: flex}}
 nav{
-    height: 10vh;
+    height: 50vh;
     min-height: 50px;
     justify-content: flex-start;
     align-items: flex-end;
     vertical-align: top;
-    background-color: #C17FF0;
+    background-color: #5d5d5d;
     border-bottom: 2px black solid;
 }
 
@@ -225,13 +229,13 @@ nav .searchbox{
     border-top: 2px black solid;
     border-left: 2px black solid;
     border-right: 2px black solid;
-    color: #000000;
-    background-color: yellow;
+   color: purple;
+    background-color: #ff5000;
 }
 
 #main-nav li a:hover, #main-nav li a:focus{
     margin-bottom: 0;
-    color: #eeebe3;
+    color: #a3f4ff;
     background-color: #364065;
     font-family: "IBM Plex Sans BOLD", sans-serif;
 }
@@ -249,7 +253,7 @@ a[visible="post--False"] {
 body {
     margin: 0;
     padding: 0;
-    background-color: #eeebe3;
+    background-color: #a3f4ff;
     padding-bottom: 70px;
 }
 
@@ -263,7 +267,7 @@ body {
     font-family: "Noto sans", sans-serif;
     border-collapse: collapse;
     width: 100%;
-    background-color: #eeebe3;
+    background-color: #a3f4ff;
 }
 
 #latest-table td th{
@@ -367,6 +371,8 @@ body {
     min-height: 10vw;
 }
 
+#comment
+
 .highlighted_comment{
     background-color: #dacbc2;
     border: 2px solid black;
@@ -377,11 +383,21 @@ footer {
     bottom: 0;
     left: 0;
     width: 100%;
-    display: flex
+    display: flex;
     justify-content: space-between;
     padding: 15px 30px;
-    background-color: #eeebe3;
+    background-color: #a3f4ff;
     box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
     box-sizing: border-box;
     z-index: 1000;
+    height:1vw;
+}
+
+p, h1, h2, h3, h4, h5, h6, span, label, div, input, textarea, button{
+    color: purple;
+}
+
+button, input{
+    width:1px;
+    height:1px;
 }

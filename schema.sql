@@ -134,7 +134,7 @@ create table config
 
 -- CONFIGURATION VALUES
 -- The "version" config value is used to determine the version of the database
--- This is done to prevent version mismatch between the IdiotNet backend and the database schema
+-- This is done to prevent version mismatch between the chudnet backend and the database schema
 -- Other configuration settings are used for website security and moderation
 INSERT INTO config VALUES ('version', '1.0');
 INSERT INTO config VALUES ('join_code', null);

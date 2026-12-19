@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 
-{% block title %}IdiotNet | {{ search_user.username }}'s {{ type }}{% endblock %}
+{% block title %}chudnet | {{ search_user.username }}'s {{ type }}{% endblock %}
 {% block content %}
     <h1><a href="{{ search_user.url }}">{{ search_user.username }}'s</a> {{ type }}</h1>
     {% include 'listings/posts.html' %}

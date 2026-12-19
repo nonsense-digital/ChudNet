@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 
-{% block title %}IdiotNet | Admin Dashboard{% endblock %}
+{% block title %}chudnet | Admin Dashboard{% endblock %}
 {% block content %}
     <h1>Admin Dashboard</h1>
     {% if user.role == "member" %}
@@ -30,7 +30,7 @@
             </ol>
             <a href="{{ routes['admin_client_list'] }}">See More...</a>
         <h2>Advanced</h2>
-        <span id="property">IdiotNet Version: </span> <span>{{ config.version }}</span><br/>
+        <span id="property">chudnet Version: </span> <span>{{ config.version }}</span><br/>
         <span id="property">Join Code: </span> <span>{{ config.join_code if config.join_code_required else '[NOT ENABLED]' }}</span><br/>
         <span id="property">Signup Allowed: </span> <span>{{ config.allow_signup }}</span><br/>
         <span id="property">Require Post Approval: </span> <span>{{ config.approve_posts }}</span><br/>

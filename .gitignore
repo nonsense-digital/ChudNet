@@ -2,8 +2,8 @@
 .idea
 .env
 __pycache__
-idiotnet.sqlite
-IdiotNet.iml
+chudnet.sqlite
+chudnet.iml
 scripts
 keys
 log/*

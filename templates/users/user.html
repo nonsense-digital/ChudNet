@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 
-{% block title %}IdiotNet | {{ search_user.username }}{% endblock %}
+{% block title %}chudnet | {{ search_user.username }}{% endblock %}
 {% block content %}
     <h1>{{ search_user.username }}</h1>
     {% if search_user.punishment_status.value != "permaban" %}
@@ -57,7 +57,7 @@
             {% endif %}
         {% endif %}
     {% else %}
-        <p>This user has been removed due to violations of IdiotNet rules.</p>
+        <p>This user has been removed due to violations of chudnet rules.</p>
     {% endif %}
 
 {% endblock %}

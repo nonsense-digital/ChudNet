@@ -134,7 +134,7 @@ def user_edit(username):
             else:
                 return render_template("users/edit.html", routes=routes, user=local_user, client=client)
 
-# create your idiotnet account, using password hashing and auth tokens
+# create your chudnet account, using password hashing and auth tokens
 @users.route(routes["signup"], methods=['GET', 'POST'])
 @limiter.limit('5 per minute')
 def signup():

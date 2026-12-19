@@ -77,7 +77,7 @@ class Token:
     def client_ip(self):
         return self.__client_ip__
 
-    # Every time a user views a page on IdiotNet, extend their login time for 7 more days
+    # Every time a user views a page on chudnet, extend their login time for 7 more days
     def extend_lifetime(self, connection):
         if self.__is_deleted__:
             raise NameError(f"Token {self.token_id} has already been deleted.")
